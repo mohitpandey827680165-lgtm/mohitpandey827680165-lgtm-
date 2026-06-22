@@ -1,6 +1,6 @@
 # 👨‍💻 Mohit Pandey
 
-### Backend Engineer | Embedded Systems Enthusiast | Computer Science Student
+### Full Stack Engineer | Embedded Systems Enthusiast | Computer Science Student
 
 > "An execution engine is only as powerful as the logic that drives its automation."
 
